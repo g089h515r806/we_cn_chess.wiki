@@ -1,6 +1,6 @@
 中国象棋棋谱播放器，微信小程序版
 
-[亚艾元象棋网](http://chess.yaiyuan.com)开采用的版本，老葛开发
+[亚艾元象棋网](https://chess.yaiyuan.com)开采用的版本，老葛开发
 
 基于微信小程序canvas制作
 ![象棋播放器示例](https://github.com/g089h515r806/we_cn_chess/blob/master/img/example.png?raw=true)
